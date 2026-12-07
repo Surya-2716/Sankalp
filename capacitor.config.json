@@ -1,0 +1,14 @@
+{
+  "appId": "com.sankalp.planner",
+  "appName": "SANKALP",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#171431",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}

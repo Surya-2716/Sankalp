@@ -1,0 +1,11 @@
+/*
+  /index.html
+    Cache-Control: no-cache
+  /*
+    Content-Security-Policy: default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://www.google-analytics.com; connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none';
+    X-Content-Type-Options: nosniff
+    X-Frame-Options: DENY
+    Referrer-Policy: strict-origin-when-cross-origin
+    Permissions-Policy: microphone=(), camera=(), geolocation=(), payment=()
+    Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+    Cross-Origin-Opener-Policy: same-origin
